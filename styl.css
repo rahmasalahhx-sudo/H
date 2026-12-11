@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-image: url(../imagas/WhatsApp\ Image\ 2026-10-25\ at\ 3.56.35\ PM.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+
+}
+h1{
+    color: aliceblue;
+    transform: translateY(300px);
+
+}
+button{
+    background-color: blueviolet;
+    color: aliceblue;
+    padding: 7px 15px 7px 15px;
+    transform: translateY(300px);
+    border-radius: 15px;
+}
